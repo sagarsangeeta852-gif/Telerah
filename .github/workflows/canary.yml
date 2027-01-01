@@ -92,6 +92,8 @@ jobs:
         env:
           COMMIT_ID: ${{ github.sha }}
           LOCAL_PROPERTIES: ${{ secrets.LOCAL_PROPERTIES }}
+          TELEGRAM_APP_ID: ${{ secrets.TELEGRAM_APP_ID }}
+          TELEGRAM_APP_HASH: ${{ secrets.TELEGRAM_APP_HASH }}
         run: |
           export BUILD_TIMESTAMP=$(date +%s)
           echo "::add-matcher::.github/android-errors.json"
